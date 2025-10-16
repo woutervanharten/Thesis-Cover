@@ -1,0 +1,11 @@
+*.h5
+*.xdmf
+*.png
+*.log
+*.pvsm
+*.msh
+*.json
+*.txt
+
+results/
+
